@@ -1,0 +1,13 @@
+# Optional remote state backend. Create the S3 bucket first (manually or via separate process).
+# Uncomment and update `bucket` and `key` to enable remote state.
+
+/*
+terraform {
+  backend "s3" {
+    bucket = "my-terraform-state-bucket"
+    key    = "aws-s3-terraform/terraform.tfstate"
+    region = "us-east-1"
+    encrypt = true
+  }
+}
+*/
